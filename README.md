@@ -30,5 +30,5 @@ For each 3-trial group, mean reward is `(R1 + R2 + R3) / 3` and trial advantage 
 - `solution/hack.sh` outputs a hardcoded JSON payload and scores `0.00` during the oracle swap check, while `solution/solve.sh` scores `1.00`.
 
 ## 5. Walkthrough & Artifacts
-- **Walkthrough Video (<= 5 min, unedited):** `<ADD_WALKTHROUGH_VIDEO_LINK>`
+- **Walkthrough Video (<= 5 min, unedited):**(https://drive.google.com/file/d/1_QgOgKfSUyIEIHzLsWA21ZSqZDgBvaES/view?usp=sharing)
 - **Saved logs & transcripts:** `jobs_summary/` and `ai_transcripts/`
